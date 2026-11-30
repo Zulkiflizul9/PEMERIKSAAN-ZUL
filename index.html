@@ -18,7 +18,16 @@
   <script src="vendor/jspdf.umd.min.js" defer></script>
   <script src="vendor/jspdf.plugin.autotable.min.js" defer></script>
   <script src="vendor/opencv.js" async></script>
-  <script type="module" src="js/app.js" defer></script>
+  <!-- Application Modules (compatible with both file:// and http://) -->
+  <script src="js/omr-layout.js" defer></script>
+  <script src="js/grading.js" defer></script>
+  <script src="js/omr-processor.js" defer></script>
+  <script src="js/pdf-template.js" defer></script>
+  <script src="js/overlay.js" defer></script>
+  <script src="js/camera.js" defer></script>
+  <script src="js/exporter.js" defer></script>
+  <script src="js/demo-generator.js" defer></script>
+  <script src="js/app.js" defer></script>
 </head>
 <body>
   <!-- Header -->
@@ -173,7 +182,7 @@
         <div class="card">
           <div class="card-header card-header-between">
             <div>
-              <h3>Kunci Jawaban (<span id="keyFilledCount">0</span>/<span id="keyTotalCount">20</span>)</h3>
+              <h3>Kunci Jawaban (<span id="keyFilledCount">0</span>/<span id="keyTotalCount">30</span>)</h3>
               <small class="muted">Klik huruf jawaban untuk setiap nomor</small>
             </div>
             <div class="quick-key-box">
